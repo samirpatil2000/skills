@@ -55,6 +55,7 @@ These skills turn repeated working styles into reusable instructions.
 | `cog-replicate` | Package ML models with Replicate Cog and push to Replicate — toolchain setup, `cog.yaml`, `predict.py`, large weights with `pget`, gated HF weights, local testing, and API verification. | [`cog-replicate/SKILL.md`](cog-replicate/SKILL.md) |
 | `tripo-cli` | Generate and process 3D assets with Tripo3D CLI and Blender — modular sub-asset decomposition, PBR texturing, rigging, animation, and retopology. | [`tripo-cli/SKILL.md`](tripo-cli/SKILL.md) |
 | `orchestrator` | Orchestrate complex, multi-step tasks by planning, delegating each subtask to the cheapest capable model tier, verifying results, and integrating final output. | [`orchestrator/SKILL.md`](orchestrator/SKILL.md) |
+| `edits-mcp` | Control and automate the Edits video editor via its local HTTP MCP server — project management, timeline playback, media import, clipping, captions, and effects. (Alias: `edits`). | [`edits-mcp/SKILL.md`](edits-mcp/SKILL.md) |
 
 
 ## Repository Structure
@@ -155,6 +156,8 @@ These skills turn repeated working styles into reusable instructions.
 │   ├── README.md
 │   └── SKILL.md
 ├── orchestrator/
+│   └── SKILL.md
+├── edits-mcp/
 │   └── SKILL.md
 └── supermemory-fetch.md
 ```
