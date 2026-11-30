@@ -56,6 +56,7 @@ These skills turn repeated working styles into reusable instructions.
 | `tripo-cli` | Generate and process 3D assets with Tripo3D CLI and Blender — modular sub-asset decomposition, PBR texturing, rigging, animation, and retopology. | [`tripo-cli/SKILL.md`](tripo-cli/SKILL.md) |
 | `orchestrator` | Orchestrate complex, multi-step tasks by planning, delegating each subtask to the cheapest capable model tier, verifying results, and integrating final output. | [`orchestrator/SKILL.md`](orchestrator/SKILL.md) |
 | `edits-mcp` | Control and automate the Edits video editor via its local HTTP MCP server — project management, timeline playback, media import, clipping, captions, and effects. (Alias: `edits`). | [`edits-mcp/SKILL.md`](edits-mcp/SKILL.md) |
+| `doc-director` | Judge, direct, or critique interview-led documentary scenes, rough cuts, scripts, and archives against top documentary standards and truth gates. | [`doc-director/SKILL.md`](doc-director/SKILL.md) |
 
 
 ## Repository Structure
@@ -158,6 +159,8 @@ These skills turn repeated working styles into reusable instructions.
 ├── orchestrator/
 │   └── SKILL.md
 ├── edits-mcp/
+│   └── SKILL.md
+├── doc-director/
 │   └── SKILL.md
 └── supermemory-fetch.md
 ```
