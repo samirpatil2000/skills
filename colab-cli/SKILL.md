@@ -66,11 +66,18 @@ colab exec -s job -f notebook.ipynb
 
 # Save plots directly to local file
 colab exec -s job -f plot.py --output-image plot.png
+
+# Parallel T4/L4 workers for slow rendering / sharded jobs (3-4 instances)
+for i in 1 2 3 4; do
+  colab run --gpu T4 -s "render-$i" render.py --shard "$i" --total 4 | tee "render-$i.log" &
+done
+wait
 ```
 
 ## 4. Rules & Gotchas
 
 - **Default to `--gpu T4`:** `H100`, `A100`, and `G4` currently fail with `ColabRequestError ... Service Unavailable`. Use `--gpu T4` (or `--gpu L4` only if needed and available).
+- **Parallel T4/L4 instances:** For slow rendering or embarrassingly parallel jobs, you can run 3–4 parallel `--gpu T4` or `--gpu L4` instances with distinct session names (`-s render-1`..`render-4`). Watch for `TooManyAssignmentsError` (concurrent VM quota) and ensure every worker cleans up (`colab run` or `colab stop -s <name>`).
 - **10 MB upload cap:** Never directly `colab upload` files > 10 MB (or `.glb`/weights > 50 MB). Stage on S3 (public or presigned URL) and fetch inside Colab with `curl -fSL`.
 - **Always name sessions:** Pass `-s <name>` on `new`/`exec`/`stop`. Omitted names generate random hex IDs.
 - **State persists:** Variables and imports survive between `colab exec` calls within the same session. Reset with `colab restart-kernel -s <name>`.
