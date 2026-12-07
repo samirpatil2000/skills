@@ -32,6 +32,7 @@ Propose the technical approach:
 - Data models and dependencies
 - The simplest design that is correct — then stop simplifying
 - What could break, scale poorly, or cause tech debt
+- For any architecture involving background workers, polling loops, or remote compute (Colab, cloud batch, daemons), explicitly specify termination and abort bounds upfront: hard max wall-clock (`MAX_WALL_SEC`), consecutive poll-failure cap (`MAX_EMPTY_POLLS`), stall threshold, child-process `trap` cleanup, and pre-done `ps` orphan verification
 
 For the one or two decisions that matter most, name the rejected alternative and why in one line each. Don't pad with fake options.
 
