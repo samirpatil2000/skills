@@ -57,6 +57,7 @@ These skills turn repeated working styles into reusable instructions.
 | `orchestrator` | Orchestrate complex, multi-step tasks by planning, delegating each subtask to the cheapest capable model tier, verifying results, and integrating final output. | [`orchestrator/SKILL.md`](orchestrator/SKILL.md) |
 | `edits-mcp` | Control and automate the Edits video editor via its local HTTP MCP server — project management, timeline playback, media import, clipping, captions, and effects. (Alias: `edits`). | [`edits-mcp/SKILL.md`](edits-mcp/SKILL.md) |
 | `doc-director` | Judge, direct, or critique interview-led documentary scenes, rough cuts, scripts, and archives against top documentary standards and truth gates. | [`doc-director/SKILL.md`](doc-director/SKILL.md) |
+| `animation-director-qc` | Direct, plan, review, critique, or score animations, film shots, and generated videos with a cinematic checklist, mismatch checks, and 100-point rubric. | [`animation-director-qc/SKILL.md`](animation-director-qc/SKILL.md) |
 
 
 ## Repository Structure
@@ -161,6 +162,8 @@ These skills turn repeated working styles into reusable instructions.
 ├── edits-mcp/
 │   └── SKILL.md
 ├── doc-director/
+│   └── SKILL.md
+├── animation-director-qc/
 │   └── SKILL.md
 └── supermemory-fetch.md
 ```
