@@ -59,6 +59,7 @@ These skills turn repeated working styles into reusable instructions.
 | `doc-director` | Judge, direct, or critique interview-led documentary scenes, rough cuts, scripts, and archives against top documentary standards and truth gates. | [`doc-director/SKILL.md`](doc-director/SKILL.md) |
 | `animation-director-qc` | Direct, plan, review, critique, or score animations, film shots, and generated videos with a cinematic checklist, mismatch checks, and 100-point rubric. | [`animation-director-qc/SKILL.md`](animation-director-qc/SKILL.md) |
 | `qa-gate` | Finish any task unattended to top-1% quality: a reference agent sets the bar, a blind QA agent tests the real output, maker and QA debate fixes, and the loop runs until it passes. | [`qa-gate/SKILL.md`](qa-gate/SKILL.md) |
+| `kaggle-cli` | Run batch GPU (T4 x2), TPU (v5e-8), and CPU jobs, manage private datasets, and execute headless Blender EEVEE/Cycles renders on Kaggle via `kaggle`. | [`kaggle-cli/SKILL.md`](kaggle-cli/SKILL.md) |
 
 
 ## Repository Structure
@@ -168,6 +169,12 @@ These skills turn repeated working styles into reusable instructions.
 │   └── SKILL.md
 ├── qa-gate/
 │   └── SKILL.md
+├── kaggle-cli/
+│   ├── SKILL.md
+│   ├── references/
+│   │   └── blender.md
+│   └── scripts/
+│       └── kaggle_run.py
 └── supermemory-fetch.md
 ```
 
