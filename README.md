@@ -61,6 +61,7 @@ These skills turn repeated working styles into reusable instructions.
 | `qa-gate` | Finish any task unattended to top-1% quality: a reference agent sets the bar, two external CLI reviewers independently test the real output, maker and QA debate fixes, and the loop runs until it passes. | [`qa-gate/SKILL.md`](qa-gate/SKILL.md) |
 | `kaggle-cli` | Run batch GPU (T4 x2), TPU (v5e-8), and CPU jobs, manage private datasets, and execute headless Blender EEVEE/Cycles renders on Kaggle via `kaggle`. | [`kaggle-cli/SKILL.md`](kaggle-cli/SKILL.md) |
 | `cinematography-director` | Choose, plan, critique, or score camera angles, shots, and coverage for a clip or sequence: 2-3 tested approaches, a second-by-second shot plan, and a 100-point score. | [`cinematography-director/SKILL.md`](cinematography-director/SKILL.md) |
+| `feedback` | Get two independent expert reviews from the best available external CLI models, then consolidate them into verified, prioritized recommendations. Used by `qa-gate` for each review pass. | [`feedback/SKILL.md`](feedback/SKILL.md) |
 
 
 ## Repository Structure
@@ -177,6 +178,8 @@ These skills turn repeated working styles into reusable instructions.
 │   └── scripts/
 │       └── kaggle_run.py
 ├── cinematography-director/
+│   └── SKILL.md
+├── feedback/
 │   └── SKILL.md
 └── supermemory-fetch.md
 ```
