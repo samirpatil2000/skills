@@ -62,6 +62,7 @@ These skills turn repeated working styles into reusable instructions.
 | `kaggle-cli` | Run batch GPU (T4 x2), TPU (v5e-8), and CPU jobs, manage private datasets, and execute headless Blender EEVEE/Cycles renders on Kaggle via `kaggle`. | [`kaggle-cli/SKILL.md`](kaggle-cli/SKILL.md) |
 | `cinematography-director` | Choose, plan, critique, or score camera angles, shots, and coverage for a clip or sequence: 2-3 tested approaches, a second-by-second shot plan, and a 100-point score. | [`cinematography-director/SKILL.md`](cinematography-director/SKILL.md) |
 | `feedback` | Get two independent expert reviews from the best available external CLI models, then consolidate them into verified, prioritized recommendations. Used by `qa-gate` for each review pass. | [`feedback/SKILL.md`](feedback/SKILL.md) |
+| `video-to-mocap-prompt` | Write AI video prompts whose output will be motion-captured (SAM 3D Body, GVHMR, Rokoko Video, Move.ai, DeepMotion): locked camera, grid studio, full-body framing, timed beats. | [`video-to-mocap-prompt/SKILL.md`](video-to-mocap-prompt/SKILL.md) |
 
 
 ## Repository Structure
@@ -180,6 +181,8 @@ These skills turn repeated working styles into reusable instructions.
 ├── cinematography-director/
 │   └── SKILL.md
 ├── feedback/
+│   └── SKILL.md
+├── video-to-mocap-prompt/
 │   └── SKILL.md
 └── supermemory-fetch.md
 ```
