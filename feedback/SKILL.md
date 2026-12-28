@@ -13,6 +13,7 @@ Obtain two independent, evidence-based expert reviews of the requested work and 
 - Select the two most suitable models based on the domain, task complexity and required expertise.
 - Prefer different model families to reduce correlated biases.
 - Use any suitable combination of Claude Code CLI, Codex CLI or other available CLIs.
+- When a reviewer runs on Claude Code CLI, use Opus at medium effort: `claude -p "<reviewer prompt>" --model opus --effort medium --output-format text < /dev/null`.
 - If only one model is available, launch two isolated sessions using that model.
 - Never substitute your own assessment for an external review. Explicitly report any unavailable reviewer.
 

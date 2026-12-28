@@ -43,6 +43,8 @@ claude -p "ultracode: PROMPT. Spawn parallel subagents to investigate separate m
 # Fable (explicit user request only)
 claude -p "PROMPT" --model fable --effort max --output-format text | tee output.txt            # 5.1
 claude -p "PROMPT" --model claude-fable-5 --effort max --output-format text | tee output.txt   # 5.0
+# Independent reviewer for /feedback or /qa-gate: Opus at medium effort
+claude -p "$(cat reviewer_prompt.txt)" --model opus --effort medium --output-format text < /dev/null | tee review.txt
 # Stdin context
 git diff | claude -p "Review this diff for security and regressions" --model sonnet --effort low --output-format text
 # Structured JSON
