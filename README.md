@@ -63,6 +63,7 @@ These skills turn repeated working styles into reusable instructions.
 | `cinematography-director` | Choose, plan, critique, or score camera angles, shots, and coverage for a clip or sequence: 2-3 tested approaches, a second-by-second shot plan, and a 100-point score. | [`cinematography-director/SKILL.md`](cinematography-director/SKILL.md) |
 | `feedback` | Get two independent expert reviews from the best available external CLI models, then consolidate them into verified, prioritized recommendations. Used by `qa-gate` for each review pass. | [`feedback/SKILL.md`](feedback/SKILL.md) |
 | `video-to-mocap-prompt` | Write AI video prompts whose output will be motion-captured (SAM 3D Body, GVHMR, Rokoko Video, Move.ai, DeepMotion): locked camera, grid studio, full-body framing, timed beats. | [`video-to-mocap-prompt/SKILL.md`](video-to-mocap-prompt/SKILL.md) |
+| `modal-cli` | Run serverless CPU/GPU (T4, L4, A10G, L40S, A100, RTX-PRO-6000, H100, H200, B200, B300) jobs, parallel fan-outs, sandboxes, and endpoints on Modal via `modal`. | [`modal-cli/SKILL.md`](modal-cli/SKILL.md) |
 
 
 ## Repository Structure
@@ -183,6 +184,8 @@ These skills turn repeated working styles into reusable instructions.
 ├── feedback/
 │   └── SKILL.md
 ├── video-to-mocap-prompt/
+│   └── SKILL.md
+├── modal-cli/
 │   └── SKILL.md
 └── supermemory-fetch.md
 ```
